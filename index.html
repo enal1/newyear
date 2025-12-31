@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2026跨年祝福</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- 背景动画 -->
+        <div class="background-animation">
+            <div class="stars"></div>
+            <canvas id="fireworksCanvas"></canvas>
+        </div>
+        
+        <!-- 主标题 -->
+        <header class="header">
+            <h1 class="title">🎉 2026 跨年祝福 🎉</h1>
+            <p class="subtitle">与你一起迎接美好新年</p>
+        </header>
+        
+        <!-- 倒计时模块 -->
+        <section class="countdown-section">
+            <h2 class="countdown-title">距离 2026 年还有</h2>
+            <div class="countdown">
+                <div class="countdown-item">
+                    <div class="countdown-number" id="days">00</div>
+                    <div class="countdown-label">天</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="hours">00</div>
+                    <div class="countdown-label">时</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="minutes">00</div>
+                    <div class="countdown-label">分</div>
+                </div>
+                <div class="countdown-item">
+                    <div class="countdown-number" id="seconds">00</div>
+                    <div class="countdown-label">秒</div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- 祝福内容 -->
+        <section class="blessing-section">
+            <div class="blessing-card">
+                <div class="card-animation"></div>
+                <h3 class="blessing-title">✨ 致杨江琴的新年祝福 ✨</h3>
+                <div class="carousel-container">
+                    <div class="blessing-carousel">
+                        <p class="blessing-text active">
+                            愿新的一年里，
+                            所求皆所愿，所行皆坦途，
+                            多喜乐，长安宁，
+                            岁岁常欢愉，年年皆胜意！
+                        </p>
+                    </div>
+                </div>
+                <div class="blessing-author">
+                    —— 送给我最爱的杨江琴
+                </div>
+            </div>
+        </section>
+        
+        <!-- 互动按钮 -->
+        <section class="interactive-section">
+            <button class="btn btn-primary" onclick="playFireworks()">
+                🎆 燃放烟花
+            </button>
+            <button class="btn btn-success" onclick="playNumberFireworks()">
+                🎊 2026 特效
+            </button>
+            <button class="btn btn-secondary" onclick="changeTheme()">
+                🌈 切换主题
+            </button>
+        </section>
+        
+        <!-- 底部信息 -->
+        <footer class="footer">
+            <p>&copy; 2026 跨年祝福</p>
+        </footer>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
